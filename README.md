@@ -51,7 +51,7 @@ Khuyến nghị **Python 3.12** (conda env `py312`):
 
 ```powershell
 conda activate py312
-cd D:\VinUni\VSF\VideoSynopsis\VideoSynopsis
+cd VideoSynopsis
 ```
 
 Dependencies chính:
@@ -70,7 +70,7 @@ Dependencies chính:
 
 ```powershell
 conda activate py312
-cd D:\VinUni\VSF\VideoSynopsis\VideoSynopsis
+cd VideoSynopsis
 
 python src/run_pipeline.py `
   --video videos/Vid1.mp4 `
@@ -194,7 +194,7 @@ Video synopsis cuối cùng: `outputs/synopsis/<name>_synopsis.mp4`.
 
 ```powershell
 conda activate py312
-cd D:\VinUni\VSF\VideoSynopsis\VideoSynopsis
+cd VideoSynopsis
 python -m pytest tests/ -v
 ```
 
